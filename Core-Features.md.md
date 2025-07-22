@@ -1,0 +1,72 @@
+# Core Features
+
+## Automatic Media Detection
+
+Share Media automatically detects shareable content in specific locations:
+
+### Supported Applications
+
+- **Journal Entries**: Images and videos in journal pages
+- **Character Sheets**: Media in text editor content (ProseMirror editors) - supports both Application V1 and V2 sheets
+- **Item Sheets**: Media in text editor content (ProseMirror editors) - supports both Application V1 and V2 sheets
+
+### Detection Behavior
+
+- **Hover Activation**: Simply hover over any image or video
+- **Ready State Check**: Only fully loaded media can be shared
+- **Text Editor Focus**: Works specifically in ProseMirror text editors (rich text content areas)
+- **Context Awareness**: Detection works within content areas, not headers, tabs, or control elements
+
+## Sharing Overlay Interface
+
+The overlay provides instant access to all sharing options:
+
+### Action Buttons
+
+- **Popout**: Opens media in a popout window
+- **Popout → Specific users**: Choose recipients for popout sharing
+- **Fullscreen**: Displays media in fullscreen mode
+- **Fullscreen → Specific users**: Choose recipients for fullscreen sharing
+- **Scene**: Embeds media directly on the current scene (fit mode)
+- **Scene → Fill**: Embeds media filling the entire region
+
+### Settings Menu
+
+Configure media behavior before sharing:
+
+- **Darkness**: Apply darkness based on scene lighting (popout and fullscreen only)
+- **Immersive**: Hide UI controls (fullscreen only)
+- **Loop**: Repeat video playback
+- **Mute**: Disable audio
+
+## Three Sharing Modes
+
+### Popout Mode
+
+Creates popout windows for players:
+
+- **Non-blocking**: Players can move/resize windows
+- **Darkness Support**: Applies darkness based on the scene lighting if enabled
+- **Flexible Viewing**: Players control their experience
+
+### Fullscreen Mode
+
+Displays media covering the entire screen:
+
+- **Cinematic Experience**: Full immersion for dramatic moments
+- **Immersive Option**: Hides all UI elements if enabled
+- **Player Controls**: Players can minimize/maximize, GM can dismiss
+- **Darkness Support**: Applies darkness based on the scene lighting if enabled
+
+### Scene Mode
+
+Embeds media directly on the scene canvas:
+
+- **Region-Based**: Uses scene regions to define display areas
+- **Display Options**:
+  - **Fit**: Maintain aspect ratio within the region
+  - **Fill**: Stretch to fill the entire region
+- **Canvas Integration**: Media becomes part of the scene
+- **Persistent**: Remains visible until manually cleared
+
+> **Note**: Scene sharing requires regions with "Share Media Region" behavior. See [Setting Up Regions](Sharing-Modes.md#setting-up-regions) for configuration instructions.
