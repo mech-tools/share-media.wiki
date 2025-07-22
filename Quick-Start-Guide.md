@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 ## Your First Media Share in 3 Steps
 
 1. **Find Media**: Open any journal entry, character sheet, or item sheet with images or videos in the text editor areas
