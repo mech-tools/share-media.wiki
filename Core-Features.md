@@ -1,5 +1,3 @@
-# Core Features
-
 ## Automatic Media Detection
 
 Share Media automatically detects shareable content in specific locations:
