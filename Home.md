@@ -4,7 +4,7 @@ Welcome to the Share Media documentation! This wiki provides comprehensive guide
 
 ## Getting Started
 
-- **[Quick Start Guide](Quick-Start-Guide.md)** - Get up and running within minutes
+- **[Quick Start Guide](Quick-Start-Guide)** - Get up and running within minutes
 - **[Core Features](Core-Features.md)** - Overview of main functionality
 
 ## Detailed Guides
