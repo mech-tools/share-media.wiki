@@ -16,8 +16,8 @@ Welcome to the Share Media documentation! This wiki provides comprehensive guide
 ## Advanced Topics
 
 - **[Advanced Usage](06‐Advanced-Usage)** - Developer API, hooks, and custom regions
-- **[FAQ & Troubleshooting](07-FAQ-and-Troubleshooting)** - Common issues and solutions
+- **[FAQ & Troubleshooting](07‐FAQ-and-Troubleshooting)** - Common issues and solutions
 
 ---
 
-_Need help? Check the [FAQ](07-FAQ-and-Troubleshooting) or visit the [GitHub repository](https://github.com/mech-tools/share-media) for support._
+_Need help? Check the [FAQ](07‐FAQ-and-Troubleshooting) or visit the [GitHub repository](https://github.com/mech-tools/share-media) for support._
