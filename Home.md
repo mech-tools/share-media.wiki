@@ -15,7 +15,7 @@ Welcome to the Share Media documentation! This wiki provides comprehensive guide
 
 ## Advanced Topics
 
-- **[Advanced Usage](06-Advanced Usage)** - Developer API, hooks, and custom regions
+- **[Advanced Usage](06‐Advanced-Usage)** - Developer API, hooks, and custom regions
 - **[FAQ & Troubleshooting](07-FAQ-and-Troubleshooting)** - Common issues and solutions
 
 ---
