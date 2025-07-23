@@ -30,7 +30,7 @@ Designed for cinematic moments and dramatic reveals.
 ### Player Controls
 
 - **Dismiss**: Close the fullscreen display (GM only)
-- **Minimize**: Reduce to small popout (available to players)
+- **Minimize**: Hide the fullscreen mode (available to players)
 - **Maximize**: Return to fullscreen from minimized state (available to players)
 
 ### Best Use Cases
