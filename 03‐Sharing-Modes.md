@@ -2,6 +2,8 @@
 
 Perfect for supplementary visuals that don't need full attention.
 
+<img width="300" height="256" alt="popout" src="https://github.com/user-attachments/assets/d67aaf31-4f52-48a1-81f8-70db16c00035" />
+
 ### Features
 
 - **Resizable Windows**: Players can adjust size and position
@@ -19,6 +21,8 @@ Perfect for supplementary visuals that don't need full attention.
 ## Fullscreen Mode
 
 Designed for cinematic moments and dramatic reveals.
+
+<img width="300" height="241" alt="fullscreen" src="https://github.com/user-attachments/assets/8311db0a-0a7d-49d5-8aba-0061cc3dbc15" />
 
 ### Features
 
@@ -43,6 +47,8 @@ Designed for cinematic moments and dramatic reveals.
 ## Scene Mode
 
 Integrates media directly into the game scene.
+
+<img width="300" height="253" alt="scene" src="https://github.com/user-attachments/assets/f3957367-2eb0-4eb6-972b-76511d5a07cf" />
 
 ### Features
 
