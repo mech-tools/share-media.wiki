@@ -2,6 +2,8 @@
 
 The Media Sidebar provides a history of all shared media, allowing users to quickly re-share content and track what has been displayed during the session.
 
+<img width="221" height="600" alt="sidebar" src="https://github.com/user-attachments/assets/f52970c8-f33d-44f7-bd12-87af58463882" />
+
 ## Features
 
 ### Automatic Media Tracking
