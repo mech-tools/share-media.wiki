@@ -64,3 +64,6 @@ Exclude specific users from receiving shared media.
 - **User List**: Checkbox list of all game users
 - **Automatic Exclusion**: Blacklisted users won't receive any shares
 - **GM Override**: Gamemasters can still receive shares unless specifically blacklisted
+
+> [!TIP]
+> Ideal for streamers who don't want to display copyrighted images!
