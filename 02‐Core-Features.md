@@ -32,7 +32,9 @@ The overlay provides instant access to all sharing options:
 
 Configure media behavior before sharing:
 
-- **Darkness**: Apply darkness based on scene lighting (popout and fullscreen only)
+- **Darkness**: Apply darkness based on scene lighting (popout and fullscreen only).
+
+> ⚠️ The shared media is tied to the scene’s darkness at the time of sharing and will update with darkness changes — but only as long as it's the same scene.
 - **Immersive**: Hide UI controls (fullscreen only)
 - **Loop**: Repeat video playback
 - **Mute**: Disable audio
