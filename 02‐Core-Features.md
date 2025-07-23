@@ -17,7 +17,7 @@ Share Media automatically detects shareable content in specific locations:
 
 > [!TIP]
 > You can also right-click an Item or an Actor in the right sidebar to display a Share Media option.
-> Same goes for Tokens. Right-click a Token and click the Share Media icon to share the token image or righ-click to share the actor image.
+> Same goes for Tokens: right-click a Token and click the Share Media icon to share the token image or righ-click to share the actor image.
 
 ## Sharing Overlay Interface
 
