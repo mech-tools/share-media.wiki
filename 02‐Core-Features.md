@@ -7,6 +7,10 @@ Share Media automatically detects shareable content in specific locations:
 - **Journal Entries**: Images and videos in journal pages
 - **Character Sheets**: Media in text editor content (ProseMirror editors) - supports both Application V1 and V2 sheets
 - **Item Sheets**: Media in text editor content (ProseMirror editors) - supports both Application V1 and V2 sheets
+- **Actors Directory**: Right-click on an Actor in the left sidebar to display a context menu with a Share Media option.
+- **Tokens on the scene**: Right-click on a Token then click the Share Media icon to share the token media — right-click to share the actor media
+- **Items Directory**: Right-click on an Item in the left sidebar to display a context menu with a Share Media option.
+
 
 ### Detection Behavior
 
