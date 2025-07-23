@@ -74,4 +74,5 @@ Embeds media directly on the scene canvas:
 - **Canvas Integration**: Media becomes part of the scene
 - **Persistent**: Remains visible until manually cleared
 
-> **Note**: Scene sharing requires regions with "Share Media Region" behavior. See [Setting Up Regions](03‐Sharing-Modes#setting-up-regions) for configuration instructions.
+> [!NOTE]
+> Scene sharing requires regions with "Share Media Region" behavior. See [Setting Up Regions](03‐Sharing-Modes#setting-up-regions) for configuration instructions.
