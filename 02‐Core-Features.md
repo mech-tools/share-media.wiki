@@ -28,6 +28,8 @@ The overlay provides instant access to all sharing options:
 - **Scene**: Embeds media directly on the current scene (fit mode)
 - **Scene → Fill**: Embeds media filling the entire region
 
+<img width="155" height="174" alt="overlay2" src="https://github.com/user-attachments/assets/c7e59d3d-cd09-4ba2-9e9f-3d4752174cc6" />
+
 ### Settings Menu
 
 Configure media behavior before sharing:
