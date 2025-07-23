@@ -66,4 +66,4 @@ Exclude specific users from receiving shared media.
 - **GM Override**: Gamemasters can still receive shares unless specifically blacklisted
 
 > [!TIP]
-> Ideal for streamers who don't want to display copyrighted images!
+> Ideal for streamers who don't want to display copyrighted media!
