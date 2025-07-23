@@ -39,6 +39,10 @@ Configure media behavior before sharing:
 - **Loop**: Repeat video playback
 - **Mute**: Disable audio
 
+> **Note**: Share Media stores media configuration. Once you've changed the settings for a media, it stays that way until you change them.
+
+<img width="220" height="149" alt="settings" src="https://github.com/user-attachments/assets/12830791-d0a3-4570-a384-21371858d70c" />
+
 ## Three Sharing Modes
 
 ### Popout Mode
