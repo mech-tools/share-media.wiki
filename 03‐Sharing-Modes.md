@@ -57,6 +57,12 @@ Integrates media directly into the game scene.
 - **Persistent Display**: Remains until manually cleared
 - **Interactive**: Can be controlled via scene layer
 
+### Best Use Cases
+
+- Dynamic backgrounds
+- Map overlays
+- Location-specific media
+
 ### Display Options
 
 #### Fit Mode
@@ -84,9 +90,3 @@ Integrates media directly into the game scene.
 - **Toggle Layer**: Enable/disable media controls via token controls
 - **Media Controls**: Right-click media for options
 - **HUD Interface**: Access controls only when layer is active
-
-### Best Use Cases
-
-- Dynamic backgrounds
-- Map overlays
-- Location-specific media
