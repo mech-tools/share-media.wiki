@@ -38,3 +38,6 @@ The Media Sidebar provides a history of all shared media, allowing users to quic
 
 - **Reference**: Review the media that was shared during the session (if enabled)
 - **Context**: A better understanding of story progression through the visual history
+
+> [!IMPORTANT]
+> Players can only see media that has been shared with them.
