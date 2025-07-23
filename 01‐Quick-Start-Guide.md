@@ -17,6 +17,9 @@ When you hover over a shareable media, an overlay appears with these options:
 - **Scene**: Embeds media directly on the current scene (fit mode)
 - **Scene → Fill**: Embeds media filling the entire region
 
+<img width="679" height="695" alt="overlay" src="https://github.com/user-attachments/assets/c139157c-ed0f-4496-be84-e68555ea5f8b" />
+
+
 ## Basic Workflow
 
 1. **Detection**: The module automatically detects images and videos in:
