@@ -57,6 +57,9 @@ Integrates media directly into the game scene.
 - **Persistent Display**: Remains until manually cleared
 - **Interactive**: Can be controlled via scene layer
 
+> [!CAUTION]
+> A scene media is just like any other visual on the scene, if a token doesn't have vision on it, the player won't be able to see it.
+
 ### Best Use Cases
 
 - Dynamic backgrounds
