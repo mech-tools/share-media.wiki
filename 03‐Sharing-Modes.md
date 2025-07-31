@@ -66,6 +66,9 @@ Integrates media directly into the game scene.
 - Map overlays
 - Location-specific media
 
+> [!TIP]
+> You can use this feature by having one Share Media region/tile covering the entire scene to swap the entire scene background on demand.
+
 ### Display Options
 
 #### Fit Mode
