@@ -30,7 +30,7 @@ The overlay provides instant access to all sharing options:
 - **Fullscreen**: Displays media in fullscreen mode
 - **Fullscreen → Specific users**: Choose recipients for fullscreen sharing
 - **Scene**: Embeds media directly on the current scene (fit mode)
-- **Scene → Fill**: Embeds media filling the entire region
+- **Scene → Fill**: Embeds media filling the entire area
 
 <img width="155" height="174" alt="overlay2" src="https://github.com/user-attachments/assets/c7e59d3d-cd09-4ba2-9e9f-3d4752174cc6" />
 
@@ -73,12 +73,12 @@ Displays media covering the entire screen:
 
 Embeds media directly on the scene canvas:
 
-- **Region-Based**: Uses scene regions to define display areas
+- **Area-Based**: Uses scene regions/Tiles to define display areas
 - **Display Options**:
-  - **Fit**: Maintain aspect ratio within the region
-  - **Fill**: Stretch to fill the entire region
+  - **Fit**: Maintain aspect ratio within the area
+  - **Fill**: Stretch to fill the entire area
 - **Canvas Integration**: Media becomes part of the scene
 - **Persistent**: Remains visible until manually cleared
 
 > [!WARNING]
-> Scene sharing requires regions with "Share Media Region" behavior. See [Setting Up Regions](03‐Sharing-Modes#setting-up-regions) for configuration instructions.
+> Scene sharing requires regions with "Share Media Region" behavior or tiles with Share Media enabled. See [Setting Up Areas](03‐Sharing-Modes#setting-up-areas) for configuration instructions.
