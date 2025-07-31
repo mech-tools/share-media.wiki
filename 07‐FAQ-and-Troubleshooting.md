@@ -16,11 +16,11 @@ A: Share Media only works in text editor areas (ProseMirror editors) within jour
 
 ### Scene Sharing
 
-**Q: I don't see any regions when trying to share to scene**
-A: You need to create at least one region with the "Share Media Region" behavior type. Ensure the region is enabled and has at least one shape drawn.
+**Q: I don't see any regions/tiles when trying to share to scene**
+A: You need to create at least one region with the "Share Media Region" behavior type or at least one tile with Share Media Enabled. Ensure the region is enabled and has at least one shape drawn.
 
-**Q: How do I create regions for scene sharing?**
-A: Use the region drawing tools, draw your desired area, then right-click and configure to add the "Share Media Region" behavior type.
+**Q: How do I create regions/tiles for scene sharing?**
+A: Use the layer drawing tools, draw your desired area, then right-click and configure to add the "Share Media Region" behavior type.
 
 **Q: Can I have multiple regions on one scene?**
 A: Yes! You can create multiple regions and choose which one to use when sharing. The selector will show all available regions.
