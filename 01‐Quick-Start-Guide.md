@@ -15,7 +15,7 @@ When you hover over a shareable media, an overlay appears with these options:
 - **Fullscreen**: Displays media in fullscreen mode
 - **Fullscreen → Specific users**: Choose recipients for fullscreen sharing
 - **Scene**: Embeds media directly on the current scene (fit mode)
-- **Scene → Fill**: Embeds media filling the entire region
+- **Scene → Fill**: Embeds media filling the entire area
 
 <img width="679" height="695" alt="overlay" src="https://github.com/user-attachments/assets/c139157c-ed0f-4496-be84-e68555ea5f8b" />
 
@@ -35,7 +35,7 @@ When you hover over a shareable media, an overlay appears with these options:
 4. **Target Selection**:
 
    - Select target users (if not sharing with all)
-   - Choose display region (for scene mode)
+   - Choose display region/tile (for scene mode)
 
 5. **Share**: Click "Validate" to send the media (if required)
 
@@ -43,5 +43,5 @@ When you hover over a shareable media, an overlay appears with these options:
 
 - **Permissions**: Only Game Masters can share media
 - **Media History**: All shared media is tracked in the sidebar for easy re-sharing by GMs and viewing by players
-- **Scene Regions**: Create regions with "Share Media Region" behavior for scene sharing
+- **Scene Regions/tiles**: Create regions with "Share Media Region" behavior or a Tiles with Share Media Enabled for scene sharing
 - **Settings**: Configure default behaviors in module settings to save time
