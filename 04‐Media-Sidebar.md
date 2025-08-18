@@ -2,7 +2,7 @@
 
 The Media Sidebar provides a history of all shared media, allowing users to quickly re-share content and track what has been displayed during the session.
 
-<img width="221" height="600" alt="sidebar" src="https://github.com/user-attachments/assets/f52970c8-f33d-44f7-bd12-87af58463882" />
+<img width="353" height="633" alt="image" src="https://github.com/user-attachments/assets/585d1e2c-c90a-4245-be3a-3466b478cebe" />
 
 ## Features
 
@@ -22,6 +22,7 @@ The Media Sidebar provides a history of all shared media, allowing users to quic
 ### Sidebar Controls
 
 - **Expand/Collapse**: Toggle sidebar visibility
+- **Share Link**: Share media with a link (useful for sharing a media found on internet while playing)
 - **Clear History**: Remove all tracked media
 - **Individual Deletion**: Remove specific items from history
 - **Access Control**: Restrict visibility to GMs only
