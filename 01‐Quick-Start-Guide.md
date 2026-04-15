@@ -14,11 +14,12 @@ When you hover over a shareable media, an overlay appears with these options:
 - **Popout → Specific users**: Choose recipients for popout sharing
 - **Fullscreen**: Displays media in fullscreen mode
 - **Fullscreen → Specific users**: Choose recipients for fullscreen sharing
+- **Chat**: Displays media in the chat
+- **Chat → Specific users**: Choose recipients for chat sharing
 - **Scene**: Embeds media directly on the current scene (fit mode)
 - **Scene → Fill**: Embeds media filling the entire area
 
-<img width="679" height="695" alt="overlay" src="https://github.com/user-attachments/assets/c139157c-ed0f-4496-be84-e68555ea5f8b" />
-
+<img width="790" height="778" alt="quickstart" src="https://github.com/user-attachments/assets/e83950f7-1715-4b5b-a492-1d8c41d0f7d7" />
 
 ## Basic Workflow
 
