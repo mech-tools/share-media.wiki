@@ -7,7 +7,7 @@
  * Spawn a media sharing window allowing the user to share a media with the selected configuration.
  * @param {string}  src                     Source URL of the media to share.
  * @param {Object}  [settings]              Default settings to apply to the application form.
- * @param {string}  [settings.mode]         Default sharing mode (options are: "popout", "fullscreen", "scene").
+ * @param {string}  [settings.mode]         Default sharing mode (options are: "popout", "fullscreen", "chat", "scene").
  * @param {string}  [settings.optionName]   Default option name associated to the default mode.
  * @param {string}  [settings.optionValue]  Default option value associated to the default mode.
  * @param {string}  [settings.targetArea]   Default region or tile uuid to display to ("scene" mode only).
@@ -40,6 +40,13 @@ await game.modules.shareMedia.api.share("https://foundry.vtt/image.jpg", {
   optionValue: "selection",
   darkness: true,
   immersive: false,
+});
+
+// Share with chat mode to all users
+await game.modules.shareMedia.api.share("https://foundry.vtt/video.mp4", {
+  mode: "chat",
+  optionName: "users",
+  optionValue: "all",
 });
 
 // Share to scene with display "fit" settings
@@ -188,6 +195,49 @@ await game.modules.shareMedia.api.fullscreenToSomeUsers({
 });
 ```
 
+### chatToAllUsers(options)
+
+```javascript
+/**
+ * Share a media to all active users in the chat.
+ * @param {Object}  options         Options which may changed how the media is shared.
+ * @param {string}  options.src     Source URL of the media to share.
+ * @param {boolean} [options.loop]  Should the video be looped (video only)
+ * @param {boolean} [options.mute]  should the video be muted (video only)
+ * @returns {Promise<boolean> | void}
+ */
+await game.modules.shareMedia.api.chatToAllUsers(options);
+```
+
+```javascript
+// Share an image with chat mode to all users
+await game.modules.shareMedia.api.chatToAllUsers({
+  src: "https://foundry.vtt/image.jpg",
+});
+```
+
+### chatToSomeUsers(options)
+
+```javascript
+/**
+ * Share a media to a selection of active users in the chat.
+ * @param {Object}  options         Options which may changed how the media is shared.
+ * @param {string}  options.src     Source URL of the media to share.
+ * @param {boolean} [options.loop]  Should the video be looped (video only)
+ * @param {boolean} [options.mute]  should the video be muted (video only)
+ * @returns {Promise<boolean> | void}
+ */
+await game.modules.shareMedia.api.chatToSomeUsers(options)
+```
+
+```javascript
+// Share an image with chat mode to selected users
+await game.modules.shareMedia.api.chatToSomeUsers({
+  src: "https://foundry.vtt/image.jpg",
+});
+```
+
+
 ### sceneFit(options)
 
 ```javascript
@@ -291,7 +341,7 @@ Hooks.on("shareMedia.deactivateOverlay", (overlay) => {
 });
 ```
 
-#### share-media.executePipeline
+#### shareMedia.executePipeline
 
 Called when the sharing pipeline is executed:
 
