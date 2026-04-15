@@ -14,7 +14,7 @@ A dedicated interface to browse, manage, and upload media files without leaving 
 
 ### Upload & Optimization
 
-- **Drag & Drop Upload**: Quickly add files by dropping them into the browser
+- **Drag & Drop Upload**: Quickly add files by dropping them into the browser (uploads follow the same restriction as the native Foundry File Picker)
 - **Automatic WebP Conversion**: Compatible images are converted to WebP for better performance
 - **Compression Control**: Adjust quality to balance size and fidelity  
 
