@@ -11,12 +11,12 @@ Welcome to the Share Media documentation! This wiki provides comprehensive guide
 
 - **[Sharing Modes](03‐Sharing-Modes)** - Popout, Fullscreen, and Scene sharing
 - **[Media Sidebar](04‐Media-Sidebar)** - History tracking and quick re-sharing
-- **[Settings & Configuration](05‐Settings-and-Configuration)** - Module settings and customization
+- **[Settings & Configuration](06‐Settings-and-Configuration)** - Module settings and customization
 
 ## Advanced Topics
 
-- **[Advanced Usage](06‐Advanced-Usage)** - Developer API, hooks, and custom regions
-- **[FAQ & Troubleshooting](07‐FAQ-and-Troubleshooting)** - Common issues and solutions
+- **[Advanced Usage](07‐Advanced-Usage)** - Developer API, hooks, and custom regions
+- **[FAQ & Troubleshooting](08‐FAQ-and-Troubleshooting)** - Common issues and solutions
 
 ---
 
