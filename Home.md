@@ -11,6 +11,7 @@ Welcome to the Share Media documentation! This wiki provides comprehensive guide
 
 - **[Sharing Modes](03‐Sharing-Modes)** - Popout, Fullscreen, and Scene sharing
 - **[Media Sidebar](04‐Media-Sidebar)** - History tracking and quick re-sharing
+- **[Media Browser & Uploader](05‐Media-Browser-&-Uploader)** - Media library and quick upload
 - **[Settings & Configuration](06‐Settings-and-Configuration)** - Module settings and customization
 
 ## Advanced Topics
