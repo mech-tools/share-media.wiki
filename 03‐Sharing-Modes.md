@@ -44,6 +44,25 @@ Designed for cinematic moments and dramatic reveals.
 - Important artwork showcase
 - Atmosphere-building moments
 
+## Chat Mode
+
+A lightweight way to share media directly in the chat.
+
+<img width="341" height="272" alt="chat" src="https://github.com/user-attachments/assets/4af77337-a925-41a6-a761-0208c57a9f4c" />
+
+### Features
+
+- **Seamless Integration**: Appears as a standard Foundry chat message  
+- **Inline Media Display**: Media is directly visible inside the chat card
+- **Persistent History**: Media remains accessible in chat log
+- **Non-Intrusive**: Doesn't interrupt gameplay flow
+
+### Best Use Cases
+
+- Sharing quick visual references  
+- Sending clues or small media during play  
+- Posting images without breaking immersion
+
 ## Scene Mode
 
 Integrates media directly into the game scene.
@@ -99,14 +118,14 @@ Integrates media directly into the game scene.
 #### Tile specific
 1. **Configure tile**: Open Tile configuration window
 2. **Enable Share Media**: check the field "Share Media Tile"
-3. **Give the tile a name**: fill in the tile name field
 
-<img width="452" height="219" alt="image" src="https://github.com/user-attachments/assets/88f7c270-5db5-439d-86a6-8c3f8d90a48d" />
+<img width="520" height="149" alt="tiles" src="https://github.com/user-attachments/assets/b19ee65f-98e8-4010-b273-dbd0e14d12bc" />
 
 ### Scene Layer Controls
 
-- **Toggle Layer**: Enable/disable media controls via token controls
+- **Toggle Layer**: Enable/disable media controls
 - **Media Controls**: Right-click media for options
+- **Clear all media**: quick way to clear all media on the current scene
 - **HUD Interface**: Access controls only when layer is active
 
-<img width="91" height="369" alt="image" src="https://github.com/user-attachments/assets/2701bcdc-2bcd-41d4-9d30-bbddbbb7e1f6" />
+<img width="96" height="418" alt="tools" src="https://github.com/user-attachments/assets/3973ceac-c4fc-4072-8623-7cdece3c4f15" />
