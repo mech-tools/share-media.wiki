@@ -2,7 +2,7 @@
 
 A dedicated interface to browse, manage, and upload media files without leaving Foundry.
 
-<img width="1079" height="819" alt="browser" src="https://github.com/user-attachments/assets/6b4b6af7-7316-4d40-8c58-0f5c4005b23f" />
+<img alt="browser" src="https://github.com/user-attachments/assets/6b4b6af7-7316-4d40-8c58-0f5c4005b23f" />
 
 ## Features
 
