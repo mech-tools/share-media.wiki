@@ -7,6 +7,7 @@ Share Media automatically detects shareable content in specific locations:
 - **Journal Entries**: Images and videos in journal pages
 - **Character Sheets**: Media in text editor content (ProseMirror editors) - supports both Application V1 and V2 sheets
 - **Item Sheets**: Media in text editor content (ProseMirror editors) - supports both Application V1 and V2 sheets
+- **Character and Item Sheets header**: A button is available to share the main sheet media
 
 ### Detection Behavior
 
@@ -16,7 +17,7 @@ Share Media automatically detects shareable content in specific locations:
 - **Context Awareness**: Detection works within content areas, not headers, tabs, or control elements
 
 > [!TIP]
-> You can also right-click an Item or an Actor in the right sidebar to display a Share Media option.
+> You can also right-click an Item or an Actor in the right sidebar to display a Share Media option.  
 > Same goes for Tokens: right-click a Token and click the Share Media icon to share the token image or righ-click to share the actor image.
 
 ## Sharing Overlay Interface
@@ -29,10 +30,12 @@ The overlay provides instant access to all sharing options:
 - **Popout → Specific users**: Choose recipients for popout sharing
 - **Fullscreen**: Displays media in fullscreen mode
 - **Fullscreen → Specific users**: Choose recipients for fullscreen sharing
+- **Chat**: Displays media in the chat
+- **Chat → Specific users**: Choose recipients for chat sharing
 - **Scene**: Embeds media directly on the current scene (fit mode)
 - **Scene → Fill**: Embeds media filling the entire area
 
-<img width="155" height="174" alt="overlay2" src="https://github.com/user-attachments/assets/c7e59d3d-cd09-4ba2-9e9f-3d4752174cc6" />
+<img width="101" height="166" alt="sharing modes" src="https://github.com/user-attachments/assets/ef6e546f-f50a-46b9-8ac3-afbb8136dafd" />
 
 ### Settings Menu
 
@@ -42,15 +45,16 @@ Configure media behavior before sharing:
 > [!IMPORTANT]
 > The shared media is tied to the scene’s darkness at the time of sharing and will update with darkness changes — but only as long as it's the same scene.
 - **Immersive**: Hide UI controls (fullscreen only)
+- **Controls**: Hide Fullscreen controls from players if disabled
 - **Loop**: Repeat video playback
 - **Mute**: Disable audio
 
 > [!TIP]
 > **Note**: Share Media stores media configuration. Once you've changed the settings for a media, it stays that way until you change them.
 
-<img width="220" height="149" alt="settings" src="https://github.com/user-attachments/assets/12830791-d0a3-4570-a384-21371858d70c" />
+<img width="267" height="172" alt="mediasettings" src="https://github.com/user-attachments/assets/2952b909-f60d-4c58-b4ee-c9f0775a7acc" />
 
-## Three Sharing Modes
+## Four Sharing Modes
 
 ### Popout Mode
 
@@ -68,6 +72,13 @@ Displays media covering the entire screen:
 - **Immersive Option**: Hides all UI elements if enabled
 - **Player Controls**: Players can minimize/maximize, GM can dismiss
 - **Darkness Support**: Applies darkness based on the scene lighting if enabled
+
+### Chat Mode
+
+Displays a chat message with a media:
+
+- **Regular chat cards**: Integrates in the native fullscreen chat UI
+- **Non blocking**: Allow to share a media without disrupting the game
 
 ### Scene Mode
 
